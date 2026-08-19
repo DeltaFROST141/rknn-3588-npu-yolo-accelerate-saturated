@@ -23,6 +23,7 @@
 !/README.md
 !/README_en.md
 !/LICENSE.txt
+!/docs/
 
 # 4. 反选 vendor 目录 (内部大量 .so/.a 是真依赖, 不能 ignore)
 !/librknn_api/
